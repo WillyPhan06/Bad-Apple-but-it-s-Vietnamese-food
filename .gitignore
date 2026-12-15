@@ -1,0 +1,23 @@
+# Python environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Matching caches and generated outputs
+candidates_*.npz
+/matches.csv
+/matches.meta.json
+/output_food.mp4
+/thumbs/
+
+# Input media and dataset (obtain separately; see README)
+/bad_apple.mp4
+/wing_girl.jpg
+/archive/Images/
+
+# Downloaded map data and OS metadata
+/vietnam.geo.json
+*:Zone.Identifier
+.DS_Store
+Thumbs.db
